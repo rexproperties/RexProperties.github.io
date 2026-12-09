@@ -4,27 +4,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rex Donato | Property Manager</title>
+<meta name="theme-color" content="#30343a">
+<title>Rex Donato | Rex Properties</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f1f2f4;color:#25282c;font-family:Arial,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
-.card{width:100%;max-width:420px;background:white;border-radius:20px;padding:38px 25px;box-shadow:0 12px 40px #00000012;text-align:center}
-.line{height:4px;width:55px;background:#30343a;margin:0 auto 26px}
-h1{font-size:30px;letter-spacing:2px;margin:0 0 10px}
-.role{font-size:13px;letter-spacing:3px;color:#6c727b;margin-bottom:22px}
+body{
+ margin:0;padding:24px;
+ background:#f1f2f4;color:#25282c;
+ font-family:Arial,sans-serif;
+ min-height:100vh;display:flex;
+ align-items:center;justify-content:center
+}
+.card{
+ width:100%;max-width:420px;
+ background:#fff;border-radius:20px;
+ padding:38px 25px;text-align:center;
+ box-shadow:0 12px 40px #00000012
+}
+.line{
+ height:4px;width:55px;background:#30343a;
+ margin:0 auto 26px
+}
+.brand{
+ font-size:12px;letter-spacing:3px;
+ color:#777;margin-bottom:18px
+}
+h1{font-size:29px;letter-spacing:2px;margin:0 0 10px}
+.role{
+ font-size:13px;letter-spacing:3px;
+ color:#6c727b;margin-bottom:22px
+}
 .license{font-size:13px;color:#666}
-hr{border:0;border-top:1px solid #e5e5e5;margin:28px 0}
+hr{border:0;border-top:1px solid #e5e5e5;margin:26px 0}
 .services{font-size:14px;line-height:2;color:#555}
+.contact{
+ font-size:14px;line-height:2;
+ color:#555;overflow-wrap:anywhere
+}
 .buttons{display:grid;gap:12px;margin-top:28px}
-a.btn{display:block;padding:15px;border-radius:9px;background:#30343a;color:white;text-decoration:none;font-size:14px;font-weight:bold}
-a.outline{background:white;color:#30343a;border:1px solid #30343a}
-.contact{font-size:14px;line-height:2;color:#555;overflow-wrap:anywhere}
-footer{font-size:11px;color:#999;margin-top:30px}
+.btn{
+ display:block;width:100%;padding:15px;
+ border-radius:9px;background:#30343a;
+ color:white;text-decoration:none;
+ font-size:14px;font-weight:bold;
+ border:1px solid #30343a;
+ cursor:pointer;font-family:inherit
+}
+.outline{background:white;color:#30343a}
+.btn:focus-visible{
+ outline:3px solid #8797a9;
+ outline-offset:3px
+}
+footer{
+ font-size:11px;color:#888;
+ margin-top:30px;line-height:1.7
+}
 </style>
 </head>
 <body>
 <main class="card">
 <div class="line"></div>
+<div class="brand">REX PROPERTIES</div>
 <h1>REX DONATO</h1>
 <div class="role">PROPERTY MANAGER</div>
 <div class="license">PRC No. 28367</div>
@@ -38,33 +78,82 @@ Real Estate Sales
 <hr>
 <div class="contact">
 0976 001 8987<br>
-Rex.squaremeter@gmail.com
+Rex.squaremeter@gmail.com<br>
+rexproperties.github.io
 </div>
 <div class="buttons">
 <a class="btn" href="tel:+639760018987">Call Me</a>
-<a class="btn outline" href="mailto:Rex.squaremeter@gmail.com">Send Email</a>
-<a class="btn outline" href="https://www.facebook.com/share/1AbJJJ5ELH/" target="_blank" rel="noopener">View Property Listings</a>
-<a class="btn" id="save" href="#">Save Contact</a>
+<a class="btn outline"
+ href="mailto:Rex.squaremeter@gmail.com">
+ Send Email
+</a>
+<a class="btn outline"
+ href="https://www.facebook.com/share/1AbJJJ5ELH/"
+ target="_blank" rel="noopener noreferrer">
+ View Property Listings
+</a>
+<button class="btn" id="save" type="button">
+ Save Contact
+</button>
+<button class="btn outline" id="share" type="button">
+ Share My Card
+</button>
 </div>
-<footer>PROPERTY LEASING • MANAGEMENT • SALES</footer>
+<footer>
+PROPERTY LEASING • MANAGEMENT • SALES<br>
+Metro Manila, Philippines
+</footer>
 </main>
 <script>
+const website="https://rexproperties.github.io/";
 const vcard=[
 "BEGIN:VCARD",
 "VERSION:3.0",
 "N:Donato;Rex;;;",
 "FN:Rex Donato",
+"ORG:Rex Properties",
 "TITLE:Property Manager",
 "TEL;TYPE=CELL:+639760018987",
 "EMAIL:Rex.squaremeter@gmail.com",
-"URL:https://www.facebook.com/share/1AbJJJ5ELH/",
+"URL:"+website,
 "NOTE:PRC No. 28367",
 "END:VCARD"
 ].join("\r\n");
-const blob=new Blob([vcard],{type:"text/vcard;charset=utf-8"});
-const url=URL.createObjectURL(blob);
-document.getElementById("save").href=url;
-document.getElementById("save").download="Rex_Donato.vcf";
+
+document.getElementById("save").addEventListener("click",()=>{
+ const blob=new Blob([vcard],{
+  type:"text/vcard;charset=utf-8"
+ });
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement("a");
+ a.href=url;
+ a.download="Rex_Donato.vcf";
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),10000);
+});
+
+document.getElementById("share").addEventListener("click",async()=>{
+ try{
+  if(navigator.share){
+   await navigator.share({
+    title:"Rex Donato | Rex Properties",
+    text:"Rex Properties digital business card",
+    url:website
+   });
+  }else if(navigator.clipboard && window.isSecureContext){
+   await navigator.clipboard.writeText(website);
+   alert("Business card link copied!");
+  }else{
+   prompt("Copy your business card link:",website);
+  }
+ }catch(err){
+  if(err.name!=="AbortError"){
+   prompt("Copy your business card link:",website);
+  }
+ }
+});
 </script>
 </body>
 </html>
