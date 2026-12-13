@@ -1,159 +1,236 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-PH">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#30343a">
-<title>Rex Donato | Rex Properties</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5f1">
+<meta name="description" content="Browse Metro Manila properties for sale and rent with Rex Properties.">
+<title>Rex Properties | Metro Manila Real Estate</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;padding:24px;
- background:#f1f2f4;color:#25282c;
- font-family:Arial,sans-serif;
- min-height:100vh;display:flex;
- align-items:center;justify-content:center
-}
-.card{
- width:100%;max-width:420px;
- background:#fff;border-radius:20px;
- padding:38px 25px;text-align:center;
- box-shadow:0 12px 40px #00000012
-}
-.line{
- height:4px;width:55px;background:#30343a;
- margin:0 auto 26px
-}
-.brand{
- font-size:12px;letter-spacing:3px;
- color:#777;margin-bottom:18px
-}
-h1{font-size:29px;letter-spacing:2px;margin:0 0 10px}
-.role{
- font-size:13px;letter-spacing:3px;
- color:#6c727b;margin-bottom:22px
-}
-.license{font-size:13px;color:#666}
-hr{border:0;border-top:1px solid #e5e5e5;margin:26px 0}
-.services{font-size:14px;line-height:2;color:#555}
-.contact{
- font-size:14px;line-height:2;
- color:#555;overflow-wrap:anywhere
-}
-.buttons{display:grid;gap:12px;margin-top:28px}
-.btn{
- display:block;width:100%;padding:15px;
- border-radius:9px;background:#30343a;
- color:white;text-decoration:none;
- font-size:14px;font-weight:bold;
- border:1px solid #30343a;
- cursor:pointer;font-family:inherit
-}
-.outline{background:white;color:#30343a}
-.btn:focus-visible{
- outline:3px solid #8797a9;
- outline-offset:3px
-}
-footer{
- font-size:11px;color:#888;
- margin-top:30px;line-height:1.7
-}
+:root{--bg:#f6f5f1;--paper:#fff;--ink:#202c2c;--muted:#606d68;--line:#dcded7;--accent:#205b4d;--accent2:#987d4d;--soft:#e8f0eb;--danger:#9e3737;--radius:14px;--shadow:0 12px 36px #1e302c0c;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-synthesis:none;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;line-height:1.55}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button{cursor:pointer}a{color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #b69251;outline-offset:3px}button:disabled{opacity:.55;cursor:wait}[hidden]{display:none!important}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.035em}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.65rem,6vw,5.25rem);max-width:720px}h2{font-size:clamp(1.35rem,3vw,2rem)}h3{font-size:1.2rem}small,.muted{color:var(--muted)}.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}.skip{position:absolute;top:-80px;left:12px;z-index:100;background:white;padding:12px}.skip:focus{top:8px}.header{position:sticky;top:0;z-index:10;background:#f6f5f1f5;border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-size:.94rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.mark{display:grid;place-items:center;width:36px;height:36px;flex:none;background:var(--accent);color:white;border-radius:5px;font-family:Georgia,serif;font-size:21px;letter-spacing:0}.navlinks,.actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:42px;padding:10px 15px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:650;font-size:.87rem;line-height:1.25;text-align:center}.btn:hover{border-color:var(--accent);color:var(--accent)}.primary{background:var(--accent);color:white;border-color:var(--accent)}.primary:hover{background:#17483d;color:white}.ghost{background:transparent}.danger{color:var(--danger)}.hero{padding:64px 0 34px}.hero-content{display:grid;grid-template-columns:1fr 230px;gap:22px;align-items:end}.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}.hero p:not(.eyebrow){max-width:580px;color:var(--muted);font-size:1.02rem;margin-top:18px}.hero-art{color:var(--accent);width:100%;max-width:230px;justify-self:end;opacity:.8}.filter-panel{margin-top:34px;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.filter-grid{display:grid;grid-template-columns:1.65fr 1fr 1fr 1fr 1fr;gap:12px;align-items:end}label{display:block;font-size:.78rem;font-weight:750;letter-spacing:.015em}input:not([type=checkbox]),select,textarea{display:block;width:100%;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:10px 11px;margin-top:5px;font-weight:400;font-size:.94rem}textarea{min-height:100px;resize:vertical}input::placeholder,textarea::placeholder{color:#78837e}input[type=file]{padding:8px;font-size:.85rem}input[type=checkbox]{width:17px;height:17px;accent-color:var(--accent)}.check{display:flex;align-items:center;gap:9px;font-weight:500}.filter-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:.8rem;color:var(--muted)}.text-btn{border:0;background:none;color:var(--accent);padding:7px 0;text-decoration:underline;text-underline-offset:3px;font-weight:650}.inventory{padding:13px 0 64px}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:end;margin:10px 0 20px}.section-head p{font-size:.9rem;color:var(--muted);margin-top:5px}.count{font-size:.82rem;color:var(--muted);white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.property{min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}.property:focus-within,.property:hover{border-color:#a5b8ad}.card-open{display:block;text-decoration:none;color:inherit;text-align:left;background:transparent;border:0;padding:0;width:100%;flex:1}.card-open:focus-visible{outline-offset:-4px}.photo{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e4e9e3}.photo img{width:100%;height:100%;object-fit:cover}.status,.sample{position:absolute;top:12px;padding:5px 9px;border-radius:5px;font-size:.69rem;font-weight:800;line-height:1.4}.status{left:12px;color:#fff;background:var(--accent)}.status.closed{background:#4c5755}.status.sale{background:#745d36}.sample{right:12px;background:#fff;color:#514b40;border:1px solid #e2ded4}.card-body{padding:18px}.price{font-weight:800;font-size:1.45rem;letter-spacing:-.035em;color:var(--accent);margin-bottom:6px}.price small{font-weight:500;font-size:.8rem;letter-spacing:0}.location{font-size:.85rem;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}.card-body h3{overflow-wrap:anywhere}.specs{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.79rem;color:var(--muted);border-top:1px solid #ecede8;padding-top:12px;margin-top:16px}.specs span{white-space:nowrap}.admin-actions{padding:0 14px 14px;display:flex;gap:6px;flex-wrap:wrap}.admin-actions .btn{flex:1;min-height:36px;padding:8px;font-size:.75rem}.admin{border:1px solid #b7c9be;background:#edf3ee;padding:20px;border-radius:var(--radius);margin:0 0 24px}.admin-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.admin p{font-size:.85rem;color:var(--muted);margin-bottom:14px}.admin .actions{margin-bottom:12px}.admin .actions:last-child{margin-bottom:0}.empty{border:1px dashed #b9c2ba;border-radius:var(--radius);text-align:center;padding:45px 16px;background:#ffffff80}.empty p{margin:8px 0 14px;color:var(--muted)}footer{background:#243733;color:#fff;padding:32px 0}.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-grid a{color:#e1f0e5;overflow-wrap:anywhere}.footer-grid p{color:#d0ded5;font-size:.85rem;margin-top:6px}.footer-title{font-size:1rem;font-weight:750}.footer-links{display:flex;flex-direction:column;gap:6px;font-size:.88rem}.notice{margin:0 0 14px;padding:12px;border:1px solid #d9be91;background:#fff7e9;color:#684e28;border-radius:8px;font-size:.85rem}.toast{position:fixed;z-index:100;bottom:18px;right:18px;max-width:min(420px,calc(100% - 36px));padding:12px 16px;background:#253c35;color:#fff;box-shadow:0 8px 30px #0002;border-radius:9px;font-size:.88rem}.toast.error{background:#873939}dialog{width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 28px);padding:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);color:var(--ink);box-shadow:0 20px 80px #0003;overflow:auto}dialog::backdrop{background:#14231f99}dialog.narrow{width:min(460px,calc(100% - 24px))}.dialog-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 22px;background:#fff;border-bottom:1px solid var(--line)}.close{width:42px;height:42px;border:1px solid var(--line);background:white;border-radius:8px;font-size:1.6rem;line-height:1;color:var(--ink)}.dialog-body{padding:22px}.dialog-body>p{margin-bottom:14px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.full{grid-column:1/-1}.form-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}.help{display:block;font-size:.75rem;color:var(--muted);font-weight:400;margin-top:4px}.form-error{color:var(--danger);font-size:.83rem;margin-top:10px;white-space:pre-wrap}.preview{width:150px;aspect-ratio:16/10;object-fit:cover;border-radius:8px;margin-top:8px;background:#e4e9e3}.detail-photo{width:100%;aspect-ratio:16/9;object-fit:cover;background:#e4e9e3}.detail-intro{margin-bottom:18px}.detail-intro .price{font-size:1.8rem}.description{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 20px;color:#43514b}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 22px}.tag{padding:5px 10px;border:1px solid #d6e1d9;background:var(--soft);color:#315e4e;border-radius:5px;font-size:.78rem}.inquiry{border-top:1px solid var(--line);padding-top:16px}.inquiry p{font-size:.84rem;color:var(--muted);margin:6px 0 12px}.dialog-body h3{margin-top:12px}.dialog-body .actions{margin-top:8px}.detail-status{display:inline-block;font-size:.76rem;font-weight:750;color:var(--accent);margin-bottom:8px}.privacy{font-size:.76rem;color:var(--muted)}
+@media(max-width:940px){.filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.filter-grid label:first-child{grid-column:span 2}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-content{grid-template-columns:1fr 160px}}@media(max-width:580px){.wrap{width:calc(100% - 28px)}.nav{min-height:64px;gap:7px}.brand{font-size:.76rem;gap:6px;letter-spacing:.04em}.mark{width:30px;height:30px;font-size:18px}.navlinks{gap:5px;flex-wrap:nowrap}.navlinks .btn{font-size:.72rem;padding:8px;min-height:42px}.hero{padding:39px 0 24px}.hero-content{display:block}.hero-art{display:none}.hero p:not(.eyebrow){font-size:.94rem;margin-top:12px}.filter-panel{margin-top:24px;padding:13px}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.filter-grid label:first-child{grid-column:1/-1}.grid{grid-template-columns:1fr;gap:14px}.card-body{padding:16px}.section-head{align-items:start}.count{white-space:normal;text-align:right}.admin{padding:14px}.admin-top{align-items:start}.admin .btn{font-size:.78rem}.form-grid{grid-template-columns:1fr}.dialog-head{padding:13px 15px}.dialog-body{padding:16px}.inventory{padding-bottom:40px}.footer-grid{gap:20px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.analytics-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:16px 0}.metric{background:var(--soft);padding:14px;border-radius:8px}.metric strong{display:block;font-size:1.5rem;color:var(--accent)}.analytics-table-wrap{overflow:auto;margin:12px 0 24px}.analytics-table{border-collapse:collapse;width:100%;font-size:.8rem}.analytics-table th,.analytics-table td{padding:9px;border-bottom:1px solid var(--line);text-align:right}.analytics-table th:first-child,.analytics-table td:first-child{text-align:left;min-width:150px}.heat-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;background:#eee;padding:6px;border-radius:8px;margin:12px 0}.heat-cell{display:grid;place-items:center;aspect-ratio:1.15;background:#fff;border-radius:3px;color:#777;font-size:.78rem}.region-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:.8rem}.analytics-consent{position:fixed;z-index:15;bottom:12px;left:12px;right:12px;max-width:570px;padding:15px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 30px #0002;border-radius:12px;font-size:.85rem}.analytics-consent .actions{margin-top:10px}.footer-links .text-btn{color:#e1f0e5;text-align:left}.analytics-controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.analytics-controls label{flex:1;min-width:125px}@media(max-width:580px){.analytics-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
-<main class="card">
-<div class="line"></div>
-<div class="brand">REX PROPERTIES</div>
-<h1>REX DONATO</h1>
-<div class="role">PROPERTY MANAGER</div>
-<div class="license">PRC No. 28367</div>
-<hr>
-<div class="services">
-<strong>PROPERTY SERVICES</strong><br>
-Property Leasing<br>
-Property Management<br>
-Real Estate Sales
-</div>
-<hr>
-<div class="contact">
-0976 001 8987<br>
-Rex.squaremeter@gmail.com<br>
-rexproperties.github.io
-</div>
-<div class="buttons">
-<a class="btn" href="tel:+639760018987">Call Me</a>
-<a class="btn outline"
- href="mailto:Rex.squaremeter@gmail.com">
- Send Email
-</a>
-<a class="btn outline"
- href="https://www.facebook.com/share/1AbJJJ5ELH/"
- target="_blank" rel="noopener noreferrer">
- View Property Listings
-</a>
-<button class="btn" id="save" type="button">
- Save Contact
-</button>
-<button class="btn outline" id="share" type="button">
- Share My Card
-</button>
-</div>
-<footer>
-PROPERTY LEASING • MANAGEMENT • SALES<br>
-Metro Manila, Philippines
-</footer>
+<a class="skip" href="#listings">Skip to property listings</a>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#top"><span class="mark" aria-hidden="true">R</span><span id="brandName">Rex Properties</span></a><div class="navlinks"><a class="btn ghost" id="contactLink" href="mailto:Rex.squaremeter@gmail.com">Contact</a><button class="btn ghost" type="button" id="manage" aria-pressed="false">Manage listings</button></div></nav></header>
+<main id="top">
+<section class="hero wrap" aria-labelledby="heroTitle"><div class="hero-content"><div><p class="eyebrow">Metro Manila · Real estate</p><h1 id="heroTitle">Find a place that fits your life.</h1><p>Explore residences, investment properties and spaces for your business. Search by location, budget or property type.</p></div><svg class="hero-art" viewBox="0 0 230 190" fill="none" aria-hidden="true"><path d="M10 172H220M35 172V72L94 35V172M94 35L151 66V172M151 108L191 88V172M18 172V115L35 103M48 87L80 68M48 109L80 90M48 131L80 112M48 153L80 134M108 68L137 84M108 90L137 106M108 112L137 128M108 134L137 150M163 122L181 113M163 143L181 134" stroke="currentColor" stroke-width="1.4"/><path d="M7 181H221M27 13H202M202 13V72" stroke="#987d4d" stroke-width="1" stroke-dasharray="3 5"/><circle cx="181" cy="32" r="14" stroke="#987d4d"/></svg></div>
+<div class="filter-panel" role="search" aria-label="Filter properties"><div class="filter-grid"><label>Keyword / location<input type="search" id="query" placeholder="e.g. Makati, 2 bedroom" autocomplete="off"></label><label>Property type<select id="typeFilter"><option value="">All properties</option><option>Condo</option><option>House &amp; Lot</option><option>Townhouse</option><option>Lot</option><option>Commercial</option></select></label><label>Listing type<select id="dealFilter"><option value="">All listings</option><option>For Sale</option><option>For Rent</option></select></label><label>Max price (₱)<input id="maxPrice" type="number" min="0" step="any" inputmode="decimal" placeholder="Any price"></label><label>Sort by<select id="sort"><option value="newest">Newest</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div><div class="filter-footer"><label class="check"><input id="availableOnly" type="checkbox"> Available only</label><button class="text-btn" id="clearFilters" type="button">Clear filters</button></div></div></section>
+<section class="inventory wrap" id="listings" aria-labelledby="listingTitle"><div id="storageWarning" class="notice" role="alert" hidden></div><section class="admin" id="admin" aria-label="Listing manager" hidden><div class="admin-top"><div><p class="eyebrow">Private browser workspace</p><h2>Listing manager</h2></div><button id="add" class="btn primary" type="button">+ Add listing</button></div><p>Changes are saved in this browser only. Export a new HTML file and replace your hosted index.html to publish them for everyone. The optional PIN is not real website authentication.</p><div class="actions"><button id="exportJSON" class="btn" type="button">Export Listings (JSON)</button><button id="importJSON" class="btn" type="button">Import Listings (JSON)</button><input id="importFile" type="file" accept=".json,application/json" hidden><button id="publish" class="btn primary" type="button">Download updated index.html</button></div><div class="actions"><button id="settings" class="btn" type="button">Brand &amp; contact</button><button id="pinSettings" class="btn" type="button">Browser PIN</button><button id="ownerAnalytics" class="btn primary" type="button">Owner analytics</button><button id="analyticsSetup" class="btn" type="button">Analytics setup</button><button id="resetDemo" class="btn danger" type="button">Reset Demo Data</button></div></section><div class="section-head"><div><p class="eyebrow">Property collection</p><h2 id="listingTitle">Explore listings</h2><p id="sampleNote" hidden>Sample listings and illustrative photos are for demonstration only.</p></div><span id="count" class="count" role="status" aria-live="polite"></span></div><div class="grid" id="propertyGrid"></div><div class="empty" id="empty" hidden><h3>No matching properties</h3><p>Try changing your filters or adding a new listing in Admin Mode.</p><button class="btn" id="emptyClear" type="button">Clear filters</button></div></section>
 </main>
+<footer><div class="wrap footer-grid"><div><div id="footerBrand" class="footer-title">Rex Properties</div><p>Property sales · Leasing · Property management</p><p id="footerCredential"></p><p>© <span id="year"></span> <span id="copyrightBrand">Rex Properties</span></p></div><div><div class="footer-links" id="footerLinks"></div><div class="footer-links"><button id="privacyChoices" class="text-btn" hidden type="button">Change analytics preference</button></div></div></div></footer>
+<dialog id="detailsDialog" aria-labelledby="detailsTitle"><div class="dialog-head"><h2 id="detailsTitle">Property details</h2><button class="close" type="button" data-close aria-label="Close property details">×</button></div><div id="detailsContent"></div></dialog>
+<dialog id="listingDialog" aria-labelledby="formTitle"><div class="dialog-head"><h2 id="formTitle">Add listing</h2><button type="button" class="close" data-close aria-label="Close listing form">×</button></div><div class="dialog-body"><form id="listingForm"><div class="form-grid"><label class="full">Title<input name="title" maxlength="150" required></label><label>Price (PHP)<input name="price" type="number" min="0" max="1000000000000" step="0.01" required></label><label>Location<input name="location" maxlength="180" required></label><label>Property type<select name="type" required><option>Condo</option><option>House &amp; Lot</option><option>Townhouse</option><option>Lot</option><option>Commercial</option></select></label><label>Status<select name="status" required><option>For Sale</option><option>For Rent</option><option>Sold</option><option>Rented</option></select><span class="help">Rental prices are monthly.</span></label><label>Bedrooms<input name="beds" type="number" min="0" max="1000" step="1" value="0" required></label><label>Bathrooms<input name="baths" type="number" min="0" max="1000" step="1" value="0" required></label><label>Floor area (sqm)<input name="area" type="number" min="0" max="100000000" step="0.01" value="0" required><span class="help">Use 0 if not applicable.</span></label><label class="full">Image URL<input name="image" type="text" inputmode="url" maxlength="2000" placeholder="https://…"><span class="help">Optional. Use a publicly accessible photo URL, or upload a photo below.</span></label><label class="full">Or upload a local photo<input id="photoUpload" type="file" accept="image/jpeg,image/png,image/webp,image/avif"><span class="help">Resized to a maximum 1200 px and stored with the listing. Browser storage is limited.</span><img id="imagePreview" class="preview" alt="Listing photo preview" hidden></label><div class="full"><button id="removePhoto" type="button" class="text-btn">Remove photo</button></div><label class="full">Description<textarea name="description" maxlength="12000" rows="5"></textarea></label><label class="full">Amenities (comma-separated)<input name="amenities" maxlength="2000" placeholder="Pool, Gym, Parking"></label><label class="full check"><input name="sample" type="checkbox"> Mark as sample / demonstration listing</label></div><p id="listingError" class="form-error" role="alert"></p><div class="form-actions"><button type="button" class="btn" data-close>Cancel</button><button id="saveListing" type="submit" class="btn primary">Save listing</button></div></form></div></dialog>
+<dialog id="settingsDialog" aria-labelledby="settingsTitle"><div class="dialog-head"><h2 id="settingsTitle">Brand &amp; contact</h2><button class="close" data-close type="button" aria-label="Close settings">×</button></div><div class="dialog-body"><form id="settingsForm"><div class="form-grid"><label class="full">Agency / brand name<input name="brand" maxlength="100" required></label><label class="full">Public email<input name="email" type="email" maxlength="200"></label><label class="full">Public phone (international format)<input name="phone" type="tel" maxlength="30"></label><label class="full">WhatsApp number (optional)<input name="whatsapp" type="tel" maxlength="30"><span class="help">Enable only if this number is registered with WhatsApp.</span></label><label class="full">Viber number (optional)<input name="viber" type="tel" maxlength="30"><span class="help">Enable only if this number is registered with Viber.</span></label><label class="full">Public credential / registration reference<input name="credential" maxlength="150"></label></div><p class="privacy">These details are public and will be included in your exported website.</p><p id="settingsError" class="form-error" role="alert"></p><div class="form-actions"><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Save settings</button></div></form></div></dialog>
+<dialog id="pinDialog" class="narrow" aria-labelledby="pinTitle"><div class="dialog-head"><h2 id="pinTitle">Browser PIN</h2><button class="close" data-close type="button" aria-label="Close PIN dialog">×</button></div><div class="dialog-body"><form id="pinForm"><p id="pinHelp" class="muted"></p><label id="pinLabel">PIN<input id="pinInput" type="password" inputmode="numeric" pattern="[0-9]{4,12}" maxlength="12" autocomplete="off"></label><p id="pinError" class="form-error" role="alert"></p><div class="form-actions"><button class="btn danger" type="button" id="removePin" hidden>Remove PIN</button><button class="btn primary" id="pinSubmit" type="submit">Unlock</button></div></form></div></dialog>
+<aside id="analyticsConsent" class="analytics-consent" hidden aria-label="Optional analytics"><strong>Help improve this website</strong><p>With your permission, we count page and property views, inquiry clicks and coarse click locations. No typed text or contact details are recorded by this feature. Our analytics provider may process technical request information. You can decline or change your choice in the footer.</p><div class="actions"><button id="analyticsAllow" class="btn primary" type="button">Allow analytics</button><button id="analyticsDecline" class="btn" type="button">Decline</button></div></aside>
+<dialog id="analyticsSetupDialog" aria-labelledby="analyticsSetupTitle"><div class="dialog-head"><h2 id="analyticsSetupTitle">Analytics connection</h2><button class="close" data-close type="button" aria-label="Close">×</button></div><div class="dialog-body"><p>Use your own Supabase project. Run the supplied SQL and authorize your owner account first. Only the public URL and publishable key will be included in your exported website; your password and analytics records will never be exported.</p><form id="analyticsSetupForm"><label>Supabase project URL<input name="projectUrl" type="url" required autocomplete="off"></label><label>Publishable API key<input name="publicKey" required autocomplete="off"></label><p class="form-error" id="analyticsSetupError" role="alert"></p><div class="form-actions"><button class="btn danger" id="disableAnalytics" type="button">Disable in next publication</button><button class="btn primary" type="submit">Save connection</button></div></form></div></dialog>
+<dialog id="analyticsDialog" aria-labelledby="analyticsTitle"><div class="dialog-head"><h2 id="analyticsTitle">Private owner analytics</h2><button class="close" data-close type="button" aria-label="Close">×</button></div><div class="dialog-body"><form id="analyticsLogin"><p id="analyticsLoginHint"></p><label>Owner email<input id="ownerEmail" type="email" required autocomplete="username"></label><label>Password<input id="ownerPassword" type="password" required autocomplete="current-password"></label><div class="form-actions"><button class="btn primary" id="analyticsLoginButton" type="submit">Sign in securely</button></div></form><p id="analyticsError" class="form-error" role="alert"></p><section id="analyticsDashboard" hidden><p class="muted">Opted-in traffic only. Views count cards at least 50% visible once per page load; clicks count opening a listing; inquiry clicks are not confirmed leads. Admin activity is excluded while Admin Mode is active. Counts include repeat visitors.</p><div class="analytics-controls"><label>Reporting period (Manila time)<select id="analyticsDays"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select></label><button class="btn" type="button" id="analyticsRefresh">Refresh</button><button class="btn" type="button" id="analyticsLogout">Sign out</button></div><div class="analytics-metrics" id="analyticsMetrics"></div><h3>Performance by property</h3><div class="analytics-table-wrap"><table class="analytics-table"><thead><tr><th>Listing</th><th>Views</th><th>Clicks</th><th>Inquiry clicks</th></tr></thead><tbody id="analyticsTable"></tbody></table></div><h3>Click heatmap</h3><p class="help">Region-relative 8 × 4 grid, top-left to bottom-right. It combines clicks on the selected region rather than replaying visitor screens.</p><div class="analytics-controls"><label>Page region<select id="heatZone"></select></label><label>Device<select id="heatDevice"><option value="">All devices</option><option>mobile</option><option>tablet</option><option>desktop</option></select></label><label>Property<select id="heatListing"></select></label></div><div class="heat-grid" id="heatGrid" aria-label="Click counts by grid cell"></div><p id="heatCaption" class="help"></p><h3>Most clicked areas</h3><div id="regionSummary"></div></section></div></dialog>
+<script id="ANALYTICS_CONFIG" type="application/json">{"url":"","key":""}</script>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<!-- DEMO_DATA is the original starter collection. PUBLISHED_DATA is the active public collection.
+     To publish: use the admin Download updated index.html button. No build or backend needed. -->
+<script id="DEMO_DATA" type="application/json">
+{"schemaVersion":1,"settings":{"brand":"Rex Properties","email":"Rex.squaremeter@gmail.com","phone":"+639760018987","whatsapp":"","viber":"","credential":"PRC No. 28367"},"listings":[
+{"id":"demo-1","title":"Contemporary 1BR at Salcedo Village","price":38000,"location":"Salcedo Village, Makati City","type":"Condo","status":"For Rent","beds":1,"baths":1,"area":48,"image":"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=75","description":"Illustrative listing: a furnished one-bedroom residence with a bright living area, open kitchen and convenient access to the Makati CBD. The price and features are hypothetical, not a verified offer.","amenities":["Swimming pool","Gym","24-hour security"],"sample":true,"createdAt":"2026-12-01T08:00:00Z","updatedAt":"2026-12-01T08:00:00Z"},
+{"id":"demo-2","title":"Two-bedroom residence in BGC","price":15800000,"location":"Bonifacio Global City, Taguig","type":"Condo","status":"For Sale","beds":2,"baths":2,"area":86,"image":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=75","description":"Illustrative listing: a spacious two-bedroom home with an open-plan living and dining area, a contemporary kitchen and easy access to retail and business districts. Not a verified offer.","amenities":["Balcony","Gym","Swimming pool"],"sample":true,"createdAt":"2026-12-02T08:00:00Z","updatedAt":"2026-12-02T08:00:00Z"},
+{"id":"demo-3","title":"Corner office suite in Ortigas Center","price":65000,"location":"Ortigas Center, Pasig City","type":"Commercial","status":"For Rent","beds":0,"baths":1,"area":95,"image":"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=75","description":"Illustrative listing: a flexible office suite suited to a growing professional team, with natural light, an efficient layout and nearby transport options. Not a verified offer.","amenities":["Elevator","Building security","Fiber-ready building"],"sample":true,"createdAt":"2026-12-03T08:00:00Z","updatedAt":"2026-12-03T08:00:00Z"},
+{"id":"demo-4","title":"Three-bedroom townhouse in New Manila","price":12800000,"location":"New Manila, Quezon City","type":"Townhouse","status":"For Sale","beds":3,"baths":3,"area":155,"image":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=75","description":"Illustrative listing: a three-level family townhouse in a residential neighborhood, with a practical floor plan and space for entertaining. Not a verified offer.","amenities":["Carport","Service area","Gated compound"],"sample":true,"createdAt":"2026-12-04T08:00:00Z","updatedAt":"2026-12-04T08:00:00Z"},
+{"id":"demo-5","title":"Family home with garden in Quezon City","price":24500000,"location":"Loyola Heights, Quezon City","type":"House & Lot","status":"For Sale","beds":4,"baths":4,"area":240,"image":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=75","description":"Illustrative listing: a detached family residence with generous living spaces, a private garden and room for two vehicles. Not a verified offer.","amenities":["Garden","Two-car parking","Service kitchen"],"sample":true,"createdAt":"2026-12-05T08:00:00Z","updatedAt":"2026-12-05T08:00:00Z"},
+{"id":"demo-6","title":"Studio near Greenbelt","price":6500000,"location":"Legazpi Village, Makati City","type":"Condo","status":"Sold","beds":0,"baths":1,"area":32,"image":"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=75","description":"Illustrative sold listing: an efficient city studio close to dining, shopping and the business district. Included to demonstrate the sold status. No actual transaction is represented.","amenities":["Gym","Lobby","24-hour security"],"sample":true,"createdAt":"2026-12-06T08:00:00Z","updatedAt":"2026-12-06T08:00:00Z"}]}
+</script>
+<script id="PUBLISHED_DATA" type="application/json">null</script>
 <script>
-const website="https://rexproperties.github.io/";
-const vcard=[
-"BEGIN:VCARD",
-"VERSION:3.0",
-"N:Donato;Rex;;;",
-"FN:Rex Donato",
-"ORG:Rex Properties",
-"TITLE:Property Manager",
-"TEL;TYPE=CELL:+639760018987",
-"EMAIL:Rex.squaremeter@gmail.com",
-"URL:"+website,
-"NOTE:PRC No. 28367",
-"END:VCARD"
-].join("\r\n");
+'use strict';
+// Everything below runs without packages or a server. Storage is intentionally local.
+const $ = id => document.getElementById(id);
+const copy = value => JSON.parse(JSON.stringify(value));
+const TYPES = ['Condo','House & Lot','Townhouse','Lot','Commercial'];
+const STATUSES = ['For Sale','For Rent','Sold','Rented'];
+const closed = p => p.status === 'Sold' || p.status === 'Rented';
+const deal = p => ['For Rent','Rented'].includes(p.status) ? 'For Rent' : 'For Sale';
+const priceFormat = new Intl.NumberFormat('en-PH',{style:'currency',currency:'PHP',minimumFractionDigits:0,maximumFractionDigits:2});
+const numberFormat = new Intl.NumberFormat('en-PH',{maximumFractionDigits:2});
+const now = () => new Date().toISOString();
+const uid = () => globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+const plain = (x,max) => typeof x === 'string' ? x.trim().slice(0,max) : '';
+const defaults = JSON.parse($('DEMO_DATA').textContent);
+const publishedRaw = JSON.parse($('PUBLISHED_DATA').textContent) || defaults;
+// Capture the original clean page BEFORE rendering or attaching state. Publishing replaces only the JSON block.
+const cleanSource = '<!doctype html>\n' + document.documentElement.outerHTML;
+function fingerprint(text){let h=2166136261;for(let i=0;i<text.length;i++){h^=text.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0).toString(16);}
+function safeImage(value){
+  const s=typeof value==='string'?value.trim():'';
+  if(!s)return '';
+  if(/^data:image\/(?:jpeg|png|webp|avif);base64,[a-z0-9+/=]+$/i.test(s)&&s.length<=1800000)return s;
+  if(s.length>2000)return '';
+  try{const u=new URL(s);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'';}catch{return '';}
+}
+function numeric(value,limit,field,integer=false){
+  if(value===''||value===null||value===undefined||typeof value==='boolean'||typeof value==='object')throw new Error(`Missing or invalid ${field}.`);
+  const n=Number(value);if(!Number.isFinite(n)||n<0||n>limit||(integer&&!Number.isInteger(n)))throw new Error(`Invalid ${field}.`);return n;
+}
+function validDate(value,fallback){const d=new Date(value);return value&&Number.isFinite(d.getTime())?d.toISOString():fallback;}
+function normalizeListing(raw){
+  if(!raw||typeof raw!=='object'||Array.isArray(raw))throw new Error('A listing must be an object.');
+  const title=plain(raw.title,150),location=plain(raw.location,180);
+  if(!title||!location||!TYPES.includes(raw.type)||!STATUSES.includes(raw.status))throw new Error('Each listing needs a title, location, valid property type and status.');
+  const image=safeImage(raw.image);if(raw.image&&!image)throw new Error(`Invalid image for ${title}. Use an HTTP(S) URL or supported image data.`);
+  const tags=Array.isArray(raw.amenities)?raw.amenities:typeof raw.amenities==='string'?raw.amenities.split(','):[];
+  return {id:plain(raw.id,100)||uid(),title,price:numeric(raw.price,1e12,'price'),location,type:raw.type,status:raw.status,beds:numeric(raw.beds??0,1000,'bedrooms',true),baths:numeric(raw.baths??0,1000,'bathrooms',true),area:numeric(raw.area??0,1e8,'floor area'),image,description:plain(raw.description,12000),amenities:[...new Set(tags.map(v=>plain(v,100)).filter(Boolean))].slice(0,50),sample:raw.sample===true,createdAt:validDate(raw.createdAt,now()),updatedAt:validDate(raw.updatedAt,now())};
+}
+function phone(value){const s=plain(value,30).replace(/[\s()-]/g,'');if(!s)return '';if(!/^\+[1-9]\d{7,14}$/.test(s))throw new Error('Phone numbers must use international format, e.g. +639760018987.');return s;}
+function normalizeSettings(raw){
+  const s={...defaults.settings,...(raw||{})};const brand=plain(s.brand,100);const email=plain(s.email,200);
+  if(!brand)throw new Error('Brand name is required.');if(email&&!/^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(email))throw new Error('Enter a valid public email address.');
+  return {brand,email,phone:phone(s.phone),whatsapp:phone(s.whatsapp),viber:phone(s.viber),credential:plain(s.credential,150)};
+}
+function normalizeDataset(raw,settingsFallback=defaults.settings){
+  const source=Array.isArray(raw)?{listings:raw,settings:settingsFallback}:raw;
+  if(!source||!Array.isArray(source.listings))throw new Error('JSON must contain a listings array.');
+  if(source.schemaVersion!==undefined&&source.schemaVersion!==1)throw new Error('Unsupported JSON schema version.');
+  if(source.listings.length>2000)throw new Error('This lightweight version supports up to 2,000 listings.');
+  const listings=source.listings.map(normalizeListing);const ids=new Set();
+  for(const p of listings){if(ids.has(p.id))throw new Error(`Duplicate listing ID: ${p.id}`);ids.add(p.id);}
+  return {schemaVersion:1,settings:normalizeSettings(source.settings||settingsFallback),listings};
+}
+const published=normalizeDataset(publishedRaw);
+// A publication-specific key prevents old local drafts from masking a newly published version.
+const storageKey='rexproperties:listings:v1:'+fingerprint(JSON.stringify(published));
+const pinKey='rexproperties:local-pin:v1';
+const repo={
+  load(){const raw=localStorage.getItem(storageKey);return raw?normalizeDataset(JSON.parse(raw)):copy(published);},
+  save(next){localStorage.setItem(storageKey,JSON.stringify(next));},
+  export(data){return JSON.stringify(data,null,2);},
+  import(text,settings){return normalizeDataset(JSON.parse(text),settings);}
+};
+let state=copy(published),admin=false,editingId=null,uploadedImage='',photoBusy=false,photoToken=0,pinMode='unlock',toastTimer;
+function warn(message){$('storageWarning').textContent=message;$('storageWarning').hidden=false;}
+try{state=repo.load();const probe=storageKey+':probe';localStorage.setItem(probe,'1');localStorage.removeItem(probe);}catch(e){warn('Local storage is unavailable or unreadable. Published listings are shown; browser edits may not be saved. Use a normal browser window or localhost/HTTPS.');}
+function notify(message,error=false){const el=$('toast');el.textContent=message;el.classList.toggle('error',error);el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,5500);}
+function commit(next){
+  const validated=normalizeDataset(next);
+  try{repo.save(validated);}catch(e){throw new Error('Could not save to browser storage. It may be full or blocked. Your previous data is unchanged. Export a backup, or use smaller photos.');}
+  state=validated;render();
+}
+function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+function button(text,cls,handler){const b=el('button',cls,text);b.type='button';b.addEventListener('click',handler);return b;}
+function anchor(text,href,cls,external=false){const a=el('a',cls,text);a.href=href;if(external){a.target='_blank';a.rel='noopener noreferrer';}return a;}
+function fallback(type){
+  const shapes={Condo:'<path d="M160 270V92L280 45V270M280 45L360 92V270M180 115L260 85M180 151L260 121M180 187L260 157M180 223L260 193M300 103L340 124M300 139L340 160M300 175L340 196M300 211L340 232"/>',Townhouse:'<path d="M90 270V135L170 75L250 135V270M250 270V135L330 75L410 135V270M120 270V175H160V270M285 270V175H325V270M180 155H220V205H180ZM345 155H385V205H345Z"/>','House & Lot':'<path d="M95 270V150L250 55L405 150V270M72 160L250 47L428 160M210 270V178H280V270M125 173H183V225H125ZM307 173H365V225H307Z"/>',Lot:'<path d="M55 253L205 110L450 169L308 298ZM103 207L352 251M154 158L400 205M140 274L288 130M223 290L370 148"/>',Commercial:'<path d="M75 270V98H425V270M75 98H425M75 145H425M75 190H425M75 235H425M145 98V270M215 98V270M285 98V270M355 98V270"/>'};
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320"><rect width="500" height="320" fill="#e7ebe4"/><g fill="none" stroke="#8ba197" stroke-width="2">${shapes[type]||shapes.Condo}<path d="M32 270H468"/></g><circle cx="410" cy="54" r="22" fill="none" stroke="#b39a66" stroke-width="2"/><text x="250" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#586d62" letter-spacing="2">NO PHOTO AVAILABLE</text></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+}
+function propertyImage(p,lazy=true){const img=el('img');img.alt=p.sample?'Illustrative property image — sample listing':p.title;img.width=800;img.height=500;img.loading=lazy?'lazy':'eager';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>{img.src=fallback(p.type);},{once:true});img.src=p.image||fallback(p.type);return img;}
+function moneyNode(p){const n=el('div','price',priceFormat.format(p.price));if(deal(p)==='For Rent')n.append(el('small','', ' / month'));return n;}
+function specs(p){const n=el('div','specs');if(['Condo','House & Lot','Townhouse'].includes(p.type))n.append(el('span','',p.beds===0?'Studio':`${p.beds} bed${p.beds===1?'':'s'}`));if(p.type!=='Lot')n.append(el('span','',`${p.baths} bath${p.baths===1?'':'s'}`));if(p.area>0)n.append(el('span','',`${numberFormat.format(p.area)} sqm`));else n.append(el('span','','Area on request'));n.append(el('span','',p.type));return n;}
+function inquiryText(p){return `Hello ${state.settings.brand},\n\nI would like to inquire about ${p.title} in ${p.location} (${priceFormat.format(p.price)}${deal(p)==='For Rent'?' per month':''}).${p.sample?' I understand this is a sample listing and would like information on similar available properties.':closed(p)?' Do you have similar available properties?':' Is it still available?'}\n\nThank you.`;}
+function mailLink(email,subject,body){return 'mailto:'+email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);}
+async function copyMessage(message){try{await navigator.clipboard.writeText(message);notify('Inquiry message copied.');}catch{const t=el('textarea');t.value=message;t.style.position='fixed';t.style.top='0';t.style.left='0';t.style.opacity='0';const parent=document.querySelector('dialog[open]')||document.body;parent.append(t);t.select();let ok=false;try{ok=document.execCommand('copy');}catch{}t.remove();if(ok)notify('Inquiry message copied.');else window.prompt('Copy this inquiry message:',message);}}
+function contactActions(p){const s=state.settings,n=el('div','actions'),message=inquiryText(p);if(s.email)n.append(anchor('Email inquiry',mailLink(s.email,'Property inquiry: '+p.title,message),'btn primary'));if(s.whatsapp)n.append(anchor('WhatsApp','https://wa.me/'+s.whatsapp.slice(1)+'?text='+encodeURIComponent(message),'btn',true));if(s.viber)n.append(anchor('Open Viber','viber://chat?number='+encodeURIComponent(s.viber),'btn'));if(s.phone)n.append(anchor('Call','tel:'+s.phone,'btn'));n.append(button('Copy inquiry','btn',()=>copyMessage(message)));return n;}
+function openDetails(p){
+  detailId=p.id;track('open',p.id);
+  $('detailsTitle').textContent=p.title;const host=$('detailsContent');host.replaceChildren();const image=propertyImage(p,false);image.className='detail-photo';host.append(image);const b=el('div','dialog-body');const intro=el('div','detail-intro');intro.append(el('div','detail-status',p.status+(p.sample?' · SAMPLE LISTING':'')),moneyNode(p),el('p','location',p.location),specs(p));b.append(intro,el('h3','','About this property'),el('p','description',p.description||'Contact us for additional property details.'));
+  if(p.amenities.length){b.append(el('h3','','Amenities'));const tags=el('div','tags');for(const amenity of p.amenities)tags.append(el('span','tag',amenity));b.append(tags);}
+  const inquiry=el('div','inquiry');inquiry.append(el('h3','',closed(p)?'Ask about similar properties':'Interested in this property?'),el('p','',p.sample?'Demonstration only. Ask us about similar real properties.':state.settings.viber?'Email and WhatsApp prefill the inquiry; copy the message before opening Viber.':'Send a direct inquiry — no account or contact form required.'),contactActions(p));b.append(inquiry);host.append(b);$('detailsDialog').showModal();
+}
+function card(p){const a=el('article','property'),op=el('button','card-open');a.dataset.listingId=p.id;op.type='button';op.setAttribute('aria-label',`View ${p.title}, ${priceFormat.format(p.price)}, ${p.status}`);op.addEventListener('click',()=>openDetails(p));const image=el('div','photo');image.append(propertyImage(p),el('span','status'+(closed(p)?' closed':p.status==='For Sale'?' sale':''),p.status));if(p.sample)image.append(el('span','sample','SAMPLE'));const body=el('div','card-body');body.append(moneyNode(p),el('h3','',p.title),el('p','location',p.location),specs(p));op.append(image,body);a.append(op);
+  if(admin){const bar=el('div','admin-actions');bar.append(button('Edit','btn',()=>openListing(p)),button(closed(p)?'Reopen':deal(p)==='For Sale'?'Mark sold':'Mark rented','btn',()=>quickStatus(p)),button('Delete','btn danger',()=>deleteListing(p)));a.append(bar);}return a;
+}
+function filtered(){
+  const tokens=$('query').value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean),type=$('typeFilter').value,kind=$('dealFilter').value,max=$('maxPrice').value,available=$('availableOnly').checked;
+  const result=state.listings.filter(p=>{const hay=[p.title,p.location,p.type,p.status,p.description,...p.amenities,`${p.beds} bedroom`,`${p.beds} bed`,`${p.baths} bath`,p.area+' sqm'].join(' ').toLocaleLowerCase();return tokens.every(t=>hay.includes(t))&&(!type||p.type===type)&&(!kind||deal(p)===kind)&&(!max||p.price<=Number(max))&&(!available||!closed(p));});
+  const mode=$('sort').value;return result.sort((a,b)=>mode==='low'?a.price-b.price||b.createdAt.localeCompare(a.createdAt):mode==='high'?b.price-a.price||b.createdAt.localeCompare(a.createdAt):b.createdAt.localeCompare(a.createdAt)||a.id.localeCompare(b.id));
+}
+function render(){
+  const s=state.settings;document.title=s.brand+' | Metro Manila Real Estate';for(const id of ['brandName','footerBrand','copyrightBrand'])$(id).textContent=s.brand;$('footerCredential').textContent=s.credential;$('footerCredential').hidden=!s.credential;$('year').textContent=new Date().getFullYear();
+  $('contactLink').href=s.email?'mailto:'+s.email:s.phone?'tel:'+s.phone:s.whatsapp?'https://wa.me/'+s.whatsapp.slice(1):s.viber?'viber://chat?number='+encodeURIComponent(s.viber):'#footerLinks';const links=$('footerLinks');links.replaceChildren();if(s.email)links.append(anchor(s.email,'mailto:'+s.email));if(s.phone)links.append(anchor(s.phone,'tel:'+s.phone));if(s.whatsapp)links.append(anchor('WhatsApp','https://wa.me/'+s.whatsapp.slice(1),'',true));if(s.viber)links.append(anchor('Viber','viber://chat?number='+encodeURIComponent(s.viber)));if(!links.childNodes.length)links.append(el('p','','No public contact method configured.'));
+  $('admin').hidden=!admin;$('manage').setAttribute('aria-pressed',String(admin));$('manage').textContent=admin?'Exit admin':'Manage listings';$('sampleNote').hidden=!state.listings.some(p=>p.sample);const list=filtered();$('count').textContent=`${list.length} of ${state.listings.length} ${state.listings.length===1?'listing':'listings'}`;$('propertyGrid').replaceChildren(...list.map(card));$('empty').hidden=list.length>0;observeCards();consentUI();
+}
+function clearFilters(){for(const id of ['query','typeFilter','dealFilter','maxPrice'])$(id).value='';$('sort').value='newest';$('availableOnly').checked=false;render();}
+function requireAdmin(){if(!admin)throw new Error('Open Admin Mode first.');}
+function attempt(fn){try{requireAdmin();fn();}catch(e){notify(e.message,true);}}
+function quickStatus(p){attempt(()=>{const status=closed(p)?deal(p):deal(p)==='For Sale'?'Sold':'Rented';commit({...state,listings:state.listings.map(x=>x.id===p.id?{...x,status,updatedAt:now()}:x)});notify('Status updated to '+status+'.');});}
+function deleteListing(p){attempt(()=>{if(!confirm(`Delete “${p.title}”? This removes it from your browser's collection. Export a backup first if needed.`))return;commit({...state,listings:state.listings.filter(x=>x.id!==p.id)});notify('Listing deleted.');});}
+const form=$('listingForm');
+function updatePreview(){const value=uploadedImage||safeImage(form.elements.image.value);const preview=$('imagePreview');preview.hidden=!value;if(value){preview.onerror=()=>{preview.onerror=null;preview.src=fallback(form.elements.type.value);};preview.src=value;}else preview.removeAttribute('src');}
+function openListing(p){attempt(()=>{editingId=p?p.id:null;uploadedImage='';photoToken++;photoBusy=false;$('saveListing').disabled=false;form.reset();$('listingError').textContent='';$('formTitle').textContent=p?'Edit listing':'Add listing';if(p){for(const k of ['title','price','location','type','status','beds','baths','area','description'])form.elements[k].value=p[k];form.elements.amenities.value=p.amenities.join(', ');form.elements.sample.checked=p.sample;if(p.image.startsWith('data:'))uploadedImage=p.image;else form.elements.image.value=p.image;}updatePreview();$('listingDialog').showModal();});}
+async function resizePhoto(file){if(!/^image\/(jpeg|png|webp|avif)$/.test(file.type)||file.size>15*1024*1024)throw new Error('Choose a JPEG, PNG, WebP or AVIF image under 15 MB.');const url=URL.createObjectURL(file);try{const img=new Image();await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error('This image could not be read.'));img.src=url;});const scale=Math.min(1,1200/Math.max(img.naturalWidth,img.naturalHeight));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.naturalWidth*scale));c.height=Math.max(1,Math.round(img.naturalHeight*scale));const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);let data=c.toDataURL('image/jpeg',.78);if(data.length>1800000)data=c.toDataURL('image/jpeg',.5);if(!safeImage(data))throw new Error('The resized photo is too large. Choose a smaller image.');return data;}finally{URL.revokeObjectURL(url);}}
+$('photoUpload').addEventListener('change',async()=>{const file=$('photoUpload').files[0];if(!file)return;const token=++photoToken;photoBusy=true;$('saveListing').disabled=true;$('listingError').textContent='';try{const data=await resizePhoto(file);if(token!==photoToken)return;uploadedImage=data;form.elements.image.value='';updatePreview();}catch(e){if(token===photoToken)$('listingError').textContent=e.message;}finally{if(token===photoToken){photoBusy=false;$('saveListing').disabled=false;}}});
+form.elements.image.addEventListener('input',()=>{photoToken++;photoBusy=false;$('saveListing').disabled=false;uploadedImage='';$('photoUpload').value='';updatePreview();});
+$('removePhoto').addEventListener('click',()=>{photoToken++;photoBusy=false;$('saveListing').disabled=false;uploadedImage='';form.elements.image.value='';$('photoUpload').value='';updatePreview();});
+form.addEventListener('submit',e=>{e.preventDefault();$('listingError').textContent='';try{requireAdmin();if(photoBusy)throw new Error('The photo is still being prepared.');const old=state.listings.find(p=>p.id===editingId);const raw=Object.fromEntries(new FormData(form));raw.id=old?.id||uid();raw.image=uploadedImage||raw.image;raw.sample=form.elements.sample.checked;raw.createdAt=old?.createdAt||now();raw.updatedAt=now();const listing=normalizeListing(raw);const listings=old?state.listings.map(p=>p.id===old.id?listing:p):[listing,...state.listings];commit({...state,listings});clearFilters();$('listingDialog').close();notify(old?'Listing updated.':'Listing added.');}catch(e){$('listingError').textContent=e.message;}});
+$('listingDialog').addEventListener('close',()=>{photoToken++;photoBusy=false;uploadedImage='';$('photoUpload').value='';});
+function download(name,content,mime){const url=URL.createObjectURL(new Blob([content],{type:mime}));const a=anchor('',url);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);}
+function safeEmbeddedJSON(data){return JSON.stringify(data).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');}
+function publishHTML(){const doc=new DOMParser().parseFromString(cleanSource,'text/html');doc.getElementById('PUBLISHED_DATA').textContent=safeEmbeddedJSON(state);doc.getElementById('ANALYTICS_CONFIG').textContent=safeEmbeddedJSON(analyticsConfig);doc.title=state.settings.brand+' | Metro Manila Real Estate';return '<!doctype html>\n'+doc.documentElement.outerHTML;}
+$('exportJSON').addEventListener('click',()=>attempt(()=>{download('rex-properties-listings.json',repo.export(state),'application/json;charset=utf-8');notify('JSON export prepared.');}));
+$('publish').addEventListener('click',()=>attempt(()=>{download('index.html',publishHTML(),'text/html;charset=utf-8');notify('Updated HTML prepared. Replace the hosted index.html to publish.');}));
+$('importJSON').addEventListener('click',()=>attempt(()=>$('importFile').click()));
+$('importFile').addEventListener('change',async()=>{const f=$('importFile').files[0];$('importFile').value='';if(!f)return;try{requireAdmin();if(f.size>10*1024*1024)throw new Error('JSON file exceeds 10 MB.');const next=repo.import(await f.text(),state.settings);requireAdmin();if(!confirm(`Replace your current ${state.listings.length} listings with ${next.listings.length} imported listings? Export a backup first if needed.`))return;commit(next);clearFilters();notify('Listings imported successfully.');}catch(e){notify(e.message,true);}});
+$('resetDemo').addEventListener('click',()=>attempt(()=>{if(!confirm('Replace all current listings with the six original sample listings? Your brand and contact settings will stay unchanged.'))return;commit({...state,listings:copy(defaults.listings)});clearFilters();notify('Six demo listings restored.');}));
+$('settings').addEventListener('click',()=>attempt(()=>{for(const [k,v] of Object.entries(state.settings))$('settingsForm').elements[k].value=v;$('settingsError').textContent='';$('settingsDialog').showModal();}));
+$('settingsForm').addEventListener('submit',e=>{e.preventDefault();try{requireAdmin();commit({...state,settings:normalizeSettings(Object.fromEntries(new FormData(e.currentTarget)))});$('settingsDialog').close();notify('Contact settings saved.');}catch(e){$('settingsError').textContent=e.message;}});
+// This is an accidental-edit lock, not authentication. It cannot protect a public static site.
+function localPin(){try{return localStorage.getItem(pinKey)||'';}catch{return '';}}
+async function pinDigest(pin){if(!globalThis.crypto?.subtle)throw new Error('PIN setup needs HTTPS or localhost with Web Crypto support.');const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('rexproperties-local-lock:'+pin));return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');}
+function enterAdmin(){admin=true;render();notify('Admin Mode enabled. Changes stay in this browser.');}
+function showPin(mode){pinMode=mode;$('pinTitle').textContent=mode==='unlock'?'Unlock Admin Mode':'Browser PIN';$('pinHelp').textContent=mode==='unlock'?'Enter the PIN saved in this browser.':'Set or replace a 4–12 digit PIN to prevent accidental edits. This is not secure access control and is not included in published files.';$('pinSubmit').textContent=mode==='unlock'?'Unlock':'Save PIN';$('pinInput').value='';$('pinInput').required=true;$('pinError').textContent='';$('removePin').hidden=mode==='unlock'||!localPin();$('pinDialog').showModal();}
+$('manage').addEventListener('click',()=>{if(admin){admin=false;render();return;}if(localPin())showPin('unlock');else enterAdmin();});
+$('pinSettings').addEventListener('click',()=>attempt(()=>showPin('settings')));
+$('pinForm').addEventListener('submit',async e=>{e.preventDefault();const mode=pinMode;const submit=$('pinSubmit');submit.disabled=true;$('pinError').textContent='';try{const value=$('pinInput').value;if(!/^\d{4,12}$/.test(value))throw new Error('Enter 4 to 12 digits.');const digest=await pinDigest(value);if(!$('pinDialog').open||pinMode!==mode)return;if(mode==='unlock'){if(digest!==localPin())throw new Error('Incorrect PIN.');$('pinDialog').close();enterAdmin();}else{requireAdmin();localStorage.setItem(pinKey,digest);$('pinDialog').close();notify('Browser PIN enabled.');}}catch(e){$('pinError').textContent=e.message;}finally{submit.disabled=false;}});
+$('removePin').addEventListener('click',()=>attempt(()=>{if(!confirm('Remove the accidental-edit PIN for this browser?'))return;localStorage.removeItem(pinKey);$('pinDialog').close();notify('Browser PIN removed.');}));
+$('add').addEventListener('click',()=>openListing());
+for(const id of ['query','maxPrice'])$(id).addEventListener('input',render);
+for(const id of ['typeFilter','dealFilter','sort','availableOnly'])$(id).addEventListener('change',render);
+$('clearFilters').addEventListener('click',clearFilters);$('emptyClear').addEventListener('click',clearFilters);
+for(const b of document.querySelectorAll('[data-close]'))b.addEventListener('click',()=>b.closest('dialog').close());
+// Keep independent tabs in sync for this publication. No cross-device/server sync is implied.
+window.addEventListener('storage',e=>{if(e.key===storageKey){try{state=repo.load();render();}catch{warn('A change from another tab could not be read.');}}});
+// Private analytics: public writes, owner-authenticated aggregate reads. No analytics data in HTML exports.
+const analyticsPublished=JSON.parse($('ANALYTICS_CONFIG').textContent);
+const analyticsKey='rexproperties:analytics-config:v1',consentKey='rexproperties:analytics-consent:v1';
+function localGet(k){try{return localStorage.getItem(k);}catch{return null;}}
+function localSet(k,v){try{localStorage.setItem(k,v);}catch{}}
+function validAnalytics(c){return c&&/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(c.url)&&/^sb_publishable_[A-Za-z0-9_-]+$/.test(c.key);}
+let analyticsConfig=analyticsPublished;try{const c=JSON.parse(localGet(analyticsKey));if(validAnalytics(c)||(c&&c.url===''&&c.key===''))analyticsConfig=c;}catch{}
+let consent=localGet(consentKey),ownerToken='',ownerRows=[],analyticsRun=0,pageCounted=false,seenCards=new Set(),observer=null,queue=[],timer=0,eventCount=0,detailId='';
+const device=()=>matchMedia('(max-width: 580px)').matches?'mobile':matchMedia('(max-width: 940px)').matches?'tablet':'desktop';
+const privacySignal=()=>navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1';
+const canTrack=()=>validAnalytics(analyticsPublished)&&consent==='yes'&&!privacySignal()&&!admin&&!ownerToken&&document.visibilityState==='visible';
+function apiHeaders(c,token){const h={apikey:c.key,'Content-Type':'application/json'};if(token)h.Authorization='Bearer '+token;return h;}
+async function requestAnalytics(c,path,body,token){const res=await fetch(c.url+path,{method:'POST',headers:apiHeaders(c,token),body:JSON.stringify(body),cache:'no-store',referrerPolicy:'no-referrer'});if(!res.ok)throw new Error(res.status===401||res.status===403?'Access denied or expired. Check owner credentials and authorization.':'Analytics request failed ('+res.status+'). Check the Supabase setup.');return res.json();}
+function flushAnalytics(){clearTimeout(timer);timer=0;if(!queue.length)return;const batch=queue.splice(0,30);fetch(analyticsPublished.url+'/rest/v1/rpc/rex_record_events',{method:'POST',headers:apiHeaders(analyticsPublished),body:JSON.stringify({events:batch}),keepalive:true,cache:'no-store',referrerPolicy:'no-referrer'}).catch(()=>{});if(queue.length)timer=setTimeout(flushAnalytics,250);}
+function track(kind,listing='',zone='',x=-1,y=-1){if(!canTrack()||eventCount>=2000)return;eventCount++;queue.push({kind,listing,zone,x,y,device:device()});if(queue.length>=30)flushAnalytics();else if(!timer)timer=setTimeout(flushAnalytics,1200);}
+function observeCards(){observer?.disconnect();if(!canTrack())return;if(!pageCounted){pageCounted=true;track('page');}if(!('IntersectionObserver' in window))return;observer=new IntersectionObserver(entries=>{if(!canTrack())return;for(const entry of entries){const id=entry.target.dataset.listingId;if(entry.isIntersecting&&entry.intersectionRatio>=.5&&!seenCards.has(id)){seenCards.add(id);track('view',id);observer.unobserve(entry.target);}}},{threshold:.5});for(const card of document.querySelectorAll('.property[data-listing-id]'))if(!seenCards.has(card.dataset.listingId))observer.observe(card);}
+function consentUI(){const active=validAnalytics(analyticsPublished);$('analyticsConsent').hidden=!active||privacySignal()||consent!==null||admin;$('privacyChoices').hidden=!active;}
+function setConsent(value){consent=value;localSet(consentKey,value);if(value!=='yes'){queue=[];clearTimeout(timer);timer=0;}consentUI();observeCards();}
+$('analyticsAllow').addEventListener('click',()=>setConsent('yes'));$('analyticsDecline').addEventListener('click',()=>setConsent('no'));$('privacyChoices').addEventListener('click',()=>{if(privacySignal()){notify('Analytics disabled by your browser privacy setting.');return;}setConsent(consent==='yes'?'no':'yes');notify(consent==='yes'?'Optional analytics enabled.':'Optional analytics disabled.');});
+window.addEventListener('pagehide',()=>{while(queue.length)flushAnalytics();clearTimeout(timer);timer=0;});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')observeCards();else while(queue.length)flushAnalytics();});
+// Only coarse, region-relative click cells. Never record text input, search terms, identities or keystrokes.
+const zones={'header':'Header / navigation','hero':'Hero section','filters':'Search & filters','card-photo':'Property card: photo','card-info':'Property card: information','detail-photo':'Details: photo','detail-info':'Details: information','inquiry':'Details: inquiry buttons','footer':'Footer / contact'};
+document.addEventListener('click',e=>{if(!canTrack()||!e.isTrusted||!(e.target instanceof Element))return;const t=e.target;if(t.closest('#manage,#admin,#analyticsConsent,#privacyChoices,dialog:not(#detailsDialog),[data-close],input,textarea,select'))return;const card=t.closest('.property[data-listing-id]');const inside=t.closest('#detailsDialog');let region,zone,id=card?.dataset.listingId||(inside?detailId:'');for(const [selector,z] of [['.inquiry','inquiry'],['.detail-photo','detail-photo'],['#detailsContent .dialog-body','detail-info'],['.property .photo','card-photo'],['.property .card-body','card-info'],['.filter-panel','filters'],['.hero-content','hero'],['.header','header'],['footer','footer']]){region=t.closest(selector);if(region){zone=z;break;}}if(t.closest('.inquiry .btn')&&id)track('inquiry',id);if(!zone||e.detail===0)return;const r=region.getBoundingClientRect();if(r.width<=0||r.height<=0)return;const x=Math.max(0,Math.min(7,Math.floor((e.clientX-r.left)/r.width*8)));const y=Math.max(0,Math.min(3,Math.floor((e.clientY-r.top)/r.height*4)));track('heat',id,zone,x,y);},true);
+$('analyticsSetup').addEventListener('click',()=>attempt(()=>{const f=$('analyticsSetupForm');f.elements.projectUrl.value=analyticsConfig.url||'';f.elements.publicKey.value=analyticsConfig.key||'';$('analyticsSetupError').textContent='';$('analyticsSetupDialog').showModal();}));
+$('analyticsSetupForm').addEventListener('submit',e=>{e.preventDefault();try{requireAdmin();const c={url:e.currentTarget.elements.projectUrl.value.trim().replace(/\/$/,''),key:e.currentTarget.elements.publicKey.value.trim()};if(!validAnalytics(c))throw new Error('Enter the HTTPS supabase.co project URL and an sb_publishable_ key. Never enter a secret or service-role key.');analyticsConfig=c;localSet(analyticsKey,JSON.stringify(c));$('analyticsSetupDialog').close();notify('Analytics configured locally. Download updated index.html and publish it to activate visitor tracking.');}catch(err){$('analyticsSetupError').textContent=err.message;}});
+$('disableAnalytics').addEventListener('click',()=>attempt(()=>{if(!confirm('Disable tracking in the next published HTML? Existing database totals are not deleted.'))return;analyticsConfig={url:'',key:''};localSet(analyticsKey,JSON.stringify(analyticsConfig));$('analyticsSetupDialog').close();notify('Download and publish updated HTML to disable analytics for visitors.');}));
+// Owner token lives in memory only. The database authorizes reads using the owner UUID allowlist.
+function clearOwner(){analyticsRun++;ownerToken='';ownerRows=[];$('analyticsLogin').hidden=false;$('analyticsDashboard').hidden=true;$('analyticsMetrics').replaceChildren();$('analyticsTable').replaceChildren();$('heatGrid').replaceChildren();$('regionSummary').replaceChildren();$('analyticsError').textContent='';$('ownerPassword').value='';}
+$('ownerAnalytics').addEventListener('click',()=>attempt(()=>{clearOwner();$('analyticsLoginButton').disabled=!validAnalytics(analyticsConfig);$('analyticsLoginHint').textContent=validAnalytics(analyticsConfig)?'Sign in with your authorized Supabase owner account.':'Configure analytics first using Analytics setup.';$('analyticsDialog').showModal();}));
+$('analyticsDialog').addEventListener('close',clearOwner);$('analyticsLogout').addEventListener('click',clearOwner);
+async function readOwner(){return requestAnalytics(analyticsConfig,'/rest/v1/rpc/rex_analytics_report',{days:Number($('analyticsDays').value)},ownerToken);}
+$('analyticsLogin').addEventListener('submit',async e=>{e.preventDefault();if(!admin||!validAnalytics(analyticsConfig))return;const run=++analyticsRun;$('analyticsLoginButton').disabled=true;$('analyticsError').textContent='';try{const result=await requestAnalytics(analyticsConfig,'/auth/v1/token?grant_type=password',{email:$('ownerEmail').value.trim(),password:$('ownerPassword').value});if(!result.access_token)throw new Error('Owner sign-in failed.');if(run!==analyticsRun)return;ownerToken=result.access_token;$('ownerPassword').value='';const rows=await readOwner();if(run!==analyticsRun)return;ownerRows=rows;$('analyticsLogin').hidden=true;$('analyticsDashboard').hidden=false;renderAnalytics();}catch(err){if(run===analyticsRun){clearOwner();$('analyticsError').textContent=err.message;}}finally{if(run===analyticsRun||!ownerToken)$('analyticsLoginButton').disabled=false;}});
+async function refreshAnalytics(){if(!ownerToken)return;const run=++analyticsRun;$('analyticsRefresh').disabled=true;$('analyticsError').textContent='';try{const rows=await readOwner();if(run!==analyticsRun)return;ownerRows=rows;renderAnalytics();}catch(err){if(run===analyticsRun){clearOwner();$('analyticsError').textContent=err.message;}}finally{$('analyticsRefresh').disabled=false;}}
+$('analyticsRefresh').addEventListener('click',refreshAnalytics);$('analyticsDays').addEventListener('change',refreshAnalytics);
+const listingName=id=>state.listings.find(p=>p.id===id)?.title||published.listings.find(p=>p.id===id)?.title||('Archived listing · '+id);
+function renderAnalytics(){const rows=ownerRows;const metric=(k)=>rows.filter(r=>r.kind===k).reduce((a,r)=>a+Number(r.total),0);const views=metric('view'),opens=metric('open');const host=$('analyticsMetrics');host.replaceChildren();for(const [name,n] of [['Page views',metric('page')],['Property card views',views],['Property clicks',opens],['Inquiry clicks',metric('inquiry')]]){const box=el('div','metric');box.append(el('small','',name),el('strong','',numberFormat.format(n)));host.append(box);}const all=new Map(state.listings.map(p=>[p.id,{view:0,open:0,inquiry:0}]));for(const r of rows){if(!r.listing||!['view','open','inquiry'].includes(r.kind))continue;if(!all.has(r.listing))all.set(r.listing,{view:0,open:0,inquiry:0});all.get(r.listing)[r.kind]+=Number(r.total);}const table=$('analyticsTable');table.replaceChildren();for(const [id,v] of [...all].sort((a,b)=>b[1].open-a[1].open||b[1].view-a[1].view)){const tr=el('tr');for(const value of [listingName(id),v.view,v.open,v.inquiry])tr.append(el('td','',String(value)));table.append(tr);}const select=$('heatListing'),old=select.value;select.replaceChildren(new Option('All properties / general areas',''));for(const id of new Set([...all.keys(),...rows.map(r=>r.listing).filter(Boolean)]))select.add(new Option(listingName(id),id));select.value=[...select.options].some(o=>o.value===old)?old:'';renderHeat();}
+function renderHeat(){const zone=$('heatZone').value,listing=$('heatListing').value,dev=$('heatDevice').value;const heat=ownerRows.filter(r=>r.kind==='heat'&&(!listing||r.listing===listing)&&(!dev||r.device===dev));const counts=Array(32).fill(0);for(const r of heat)if(r.zone===zone&&r.x>=0&&r.x<8&&r.y>=0&&r.y<4)counts[r.y*8+r.x]+=Number(r.total);const max=Math.max(0,...counts),grid=$('heatGrid');grid.replaceChildren();for(let i=0;i<32;i++){const n=counts[i],c=el('div','heat-cell',String(n));if(n){const ratio=n/max;c.style.background=`hsl(${48-48*ratio} 84% ${89-44*ratio}%)`;c.style.color=ratio>.72?'#fff':'#402719';}c.title=`Column ${i%8+1}, row ${Math.floor(i/8)+1}: ${n} clicks`;grid.append(c);}$('heatCaption').textContent=zones[zone]+' · '+counts.reduce((a,b)=>a+b,0)+' recorded pointer clicks. '+(max?'Red = busiest cell in this selection.':'No clicks in this selection.');const summary=$('regionSummary');summary.replaceChildren();for(const [z,n] of Object.entries(zones).map(([k,v])=>[v,heat.filter(r=>r.zone===k).reduce((a,r)=>a+Number(r.total),0)]).sort((a,b)=>b[1]-a[1])){const row=el('div','region-row');row.append(el('span','',z),el('strong','',String(n)));summary.append(row);}}
+for(const [k,v] of Object.entries(zones))$('heatZone').add(new Option(v,k));$('heatZone').value='card-photo';for(const id of ['heatZone','heatListing','heatDevice'])$(id).addEventListener('change',renderHeat);
 
-document.getElementById("save").addEventListener("click",()=>{
- const blob=new Blob([vcard],{
-  type:"text/vcard;charset=utf-8"
- });
- const url=URL.createObjectURL(blob);
- const a=document.createElement("a");
- a.href=url;
- a.download="Rex_Donato.vcf";
- document.body.appendChild(a);
- a.click();
- a.remove();
- setTimeout(()=>URL.revokeObjectURL(url),10000);
-});
-
-document.getElementById("share").addEventListener("click",async()=>{
- try{
-  if(navigator.share){
-   await navigator.share({
-    title:"Rex Donato | Rex Properties",
-    text:"Rex Properties digital business card",
-    url:website
-   });
-  }else if(navigator.clipboard && window.isSecureContext){
-   await navigator.clipboard.writeText(website);
-   alert("Business card link copied!");
-  }else{
-   prompt("Copy your business card link:",website);
-  }
- }catch(err){
-  if(err.name!=="AbortError"){
-   prompt("Copy your business card link:",website);
-  }
- }
-});
+render();
 </script>
 </body>
 </html>
